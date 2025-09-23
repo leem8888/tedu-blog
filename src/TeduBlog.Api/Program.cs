@@ -1,6 +1,7 @@
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
+using TeduBlog.Api;
 using TeduBlog.Core.Domain.Identity;
 using TeduBlog.Data;
 
@@ -60,5 +61,8 @@ app.UseHttpsRedirection();
 app.UseAuthorization();
 
 app.MapControllers();
+
+//Seed data
+app.MigrateDatabase();
 
 app.Run();
